@@ -1,0 +1,12 @@
+C:\Users\Prog_Sis\Documents\api\WebApplication1\bin\Release\net8.0\publish\WebApplication1.exe
+C:\Users\Prog_Sis\Documents\api\WebApplication1\bin\Release\net8.0\publish\appsettings.Development.json
+C:\Users\Prog_Sis\Documents\api\WebApplication1\bin\Release\net8.0\publish\appsettings.json
+C:\Users\Prog_Sis\Documents\api\WebApplication1\bin\Release\net8.0\publish\WebApplication1.dll
+C:\Users\Prog_Sis\Documents\api\WebApplication1\bin\Release\net8.0\publish\WebApplication1.deps.json
+C:\Users\Prog_Sis\Documents\api\WebApplication1\bin\Release\net8.0\publish\WebApplication1.runtimeconfig.json
+C:\Users\Prog_Sis\Documents\api\WebApplication1\bin\Release\net8.0\publish\WebApplication1.pdb
+C:\Users\Prog_Sis\Documents\api\WebApplication1\bin\Release\net8.0\publish\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Prog_Sis\Documents\api\WebApplication1\bin\Release\net8.0\publish\Microsoft.OpenApi.dll
+C:\Users\Prog_Sis\Documents\api\WebApplication1\bin\Release\net8.0\publish\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Prog_Sis\Documents\api\WebApplication1\bin\Release\net8.0\publish\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Prog_Sis\Documents\api\WebApplication1\bin\Release\net8.0\publish\Swashbuckle.AspNetCore.SwaggerUI.dll
