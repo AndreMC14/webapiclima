@@ -1,0 +1,12 @@
+C:\Users\Prog_Sis\Documents\webapipublish\WebApplication1.exe
+C:\Users\Prog_Sis\Documents\webapipublish\appsettings.Development.json
+C:\Users\Prog_Sis\Documents\webapipublish\appsettings.json
+C:\Users\Prog_Sis\Documents\webapipublish\WebApplication1.dll
+C:\Users\Prog_Sis\Documents\webapipublish\WebApplication1.deps.json
+C:\Users\Prog_Sis\Documents\webapipublish\WebApplication1.runtimeconfig.json
+C:\Users\Prog_Sis\Documents\webapipublish\WebApplication1.pdb
+C:\Users\Prog_Sis\Documents\webapipublish\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Prog_Sis\Documents\webapipublish\Microsoft.OpenApi.dll
+C:\Users\Prog_Sis\Documents\webapipublish\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Prog_Sis\Documents\webapipublish\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Prog_Sis\Documents\webapipublish\Swashbuckle.AspNetCore.SwaggerUI.dll
